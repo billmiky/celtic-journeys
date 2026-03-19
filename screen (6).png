@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Highlands - Itinerary Grid</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@400;600;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#fbf9f4",
+              "primary-container": "#1b3022",
+              "tertiary-fixed-dim": "#d4c4ab",
+              "surface-variant": "#e4e2dd",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "inverse-surface": "#30312e",
+              "on-surface": "#1b1c19",
+              "outline-variant": "#c3c8c1",
+              "surface-dim": "#dbdad5",
+              "on-secondary-fixed": "#021e2d",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#f2f1ec",
+              "secondary-fixed-dim": "#b1cade",
+              "on-secondary-fixed-variant": "#31495b",
+              "surface-container": "#f0eee9",
+              "tertiary-container": "#332a19",
+              "primary-fixed": "#d0e9d4",
+              "on-tertiary-container": "#9f917a",
+              "on-secondary-container": "#4f6779",
+              "error": "#ba1a1a",
+              "surface": "#fbf9f4",
+              "on-primary-container": "#819986",
+              "primary": "#061b0e",
+              "surface-tint": "#4d6453",
+              "on-tertiary-fixed": "#231a0a",
+              "surface-container-low": "#f5f3ee",
+              "on-background": "#1b1c19",
+              "surface-container-highest": "#e4e2dd",
+              "outline": "#737973",
+              "secondary": "#496173",
+              "on-tertiary-fixed-variant": "#504532",
+              "surface-container-high": "#eae8e3",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fbf9f4",
+              "on-primary-fixed-variant": "#364c3c",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed": "#f1e0c6",
+              "inverse-primary": "#b4cdb8",
+              "on-primary-fixed": "#0b2013",
+              "on-surface-variant": "#434843",
+              "secondary-fixed": "#cce6fb",
+              "on-primary": "#ffffff",
+              "secondary-container": "#cce6fb",
+              "tertiary": "#1e1607",
+              "primary-fixed-dim": "#b4cdb8",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Newsreader"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f4;
+            color: #1b1c19;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 h-16 bg-[#fbf9f4] shadow-[0px_4px_40px_rgba(6,27,14,0.04)]">
+<div class="flex items-center gap-4">
+<button class="text-[#061b0e] hover:opacity-70 transition-opacity duration-300 active:translate-y-px">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<h1 class="font-['Noto_Serif'] tracking-tight leading-tight text-xl font-bold italic text-[#061b0e]">Issue No. 01: The Highlands</h1>
+<div class="flex items-center gap-4">
+<button class="text-[#061b0e] hover:opacity-70 transition-opacity duration-300 active:translate-y-px">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-screen-xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="font-label uppercase tracking-[0.1em] text-[10px] text-secondary mb-4 block">Selected Itinerary</span>
+<h2 class="font-headline text-5xl md:text-7xl font-bold tracking-tight text-primary">The Destinations.</h2>
+<p class="mt-6 text-xl text-secondary max-w-lg leading-relaxed italic">
+                        A curated journey through the rugged peaks of Scotland and the verdant shores of Ireland.
+                    </p>
+</div>
+<!-- Filter Button Cluster -->
+<div class="flex gap-2 font-label text-[10px] uppercase tracking-widest">
+<button class="px-6 py-2 bg-primary text-on-primary border border-primary transition-colors">All</button>
+<button class="px-6 py-2 border border-outline-variant text-secondary hover:bg-surface-container-high transition-colors">Ireland</button>
+<button class="px-6 py-2 border border-outline-variant text-secondary hover:bg-surface-container-high transition-colors">Scotland</button>
+</div>
+</div>
+</section>
+<!-- Itinerary Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
+<!-- Edinburgh -->
+<article class="group">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden mb-6 relative">
+<img alt="Edinburgh cityscape" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Gothic architecture and historic stone streets of Edinburgh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo79gHhX5-xCpobUA00RLv8ZjXzqYtnmvVWIMgsopYr-lmWy2qWPz-XWcQ_MrcHJ-pu4VGd20QmtKK0-aOTDxe4yv3aDsdfC9R-ZFbzw9jwNs41LwZwne_Cf3sbOX9p9EI7yBvSUKv2LyRKevDaBBhT_OYWg7I3B-nFclX0s0nI3RsHYo6BsB75VXf71wIchN7sNmjOGGbAYZfkAK_it8Qz0WUYl1MAtXBdIN4jkI2X817joZBO8HEHS6I17SIAWN-skVtMcehz5w"/>
+<div class="absolute top-4 right-4 bg-surface/90 backdrop-blur-md px-3 py-1 text-[10px] font-label uppercase tracking-tighter text-primary">
+                        Scotland
+                    </div>
+</div>
+<h3 class="font-headline text-3xl font-bold text-primary mb-3">Edinburgh</h3>
+<p class="text-secondary leading-relaxed mb-6">
+                    Ancient stones tell stories in the shadows of the castle. A city where the medieval Old Town meets the neoclassical New Town in a dramatic silhouette.
+                </p>
+<a class="font-label text-[10px] uppercase tracking-[0.2em] text-primary border-b border-primary/20 pb-1 hover:border-primary transition-all" href="#">Explore District</a>
+</article>
+<!-- Isle of Skye -->
+<article class="group md:mt-24">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden mb-6 relative">
+<img alt="Isle of Skye landscapes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Rugged misty cliffs and green hills of Isle of Skye" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLry7LkpjtGWSF-0_X5Tr7xahwuIIPVZfNC8Wzpgkmqp2Bd_ytCiRIKNbuPrg4kTxINyhDxH5Yp0tEol8AQeJyeKsJMjjlTDuEQ0DIvOBqxq4GeTogsm-q4UszVxVxBgaRcwifT7DGS1_auZf5DJ0flLausdjFDTaggck3NnsNCAN995Gj9VXyUpBU5MWhhwobHcQfNcXDorr9EaOto1Q2ZZsMBZ3lmhTDg0nExGUclhF-vdQy1bvSQ6nYUe2kBPZgUAUTUwHXeDc"/>
+<div class="absolute top-4 right-4 bg-surface/90 backdrop-blur-md px-3 py-1 text-[10px] font-label uppercase tracking-tighter text-primary">
+                        Scotland
+                    </div>
+</div>
+<h3 class="font-headline text-3xl font-bold text-primary mb-3">Isle of Skye</h3>
+<p class="text-secondary leading-relaxed mb-6">
+                    A celestial landscape of rugged cliffs and ethereal mists. The Old Man of Storr stands guard over a land that feels untouched by the passage of centuries.
+                </p>
+<a class="font-label text-[10px] uppercase tracking-[0.2em] text-primary border-b border-primary/20 pb-1 hover:border-primary transition-all" href="#">View Route</a>
+</article>
+<!-- Galway -->
+<article class="group">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden mb-6 relative">
+<img alt="Galway streets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Colorful storefronts and harbor of Galway Ireland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGKDGDBuAy119y9zztQe6ErxUTPsJEepRW7L7x-WeIzN3L_X2wTAIyNTJ0bxtlrZItmjK2gm0Q-VN1nbJiFEd9t2v0A1CgSsYmNrw8XTsUQZY4COOLRVZ0AU4OZgRGtlOisJzVyErQu3k_Jhtnv9jc3c0DgOZcU93eBTh0IKALtpfeyzHPPNKvG1r_REJ6AFGgQRM4ROkVzlyvvNLblGweybLZ6OAwdq4ShDPBMuxZaBCBa2MY7XaNxnv3fQB9Jr8pkiEUUyZ_I7c"/>
+<div class="absolute top-4 right-4 bg-surface/90 backdrop-blur-md px-3 py-1 text-[10px] font-label uppercase tracking-tighter text-primary">
+                        Ireland
+                    </div>
+</div>
+<h3 class="font-headline text-3xl font-bold text-primary mb-3">Galway</h3>
+<p class="text-secondary leading-relaxed mb-6">
+                    The cultural heart of the West, where the Salt Hill breeze carries the sounds of traditional fiddles. A harbor city defined by its vibrant energy.
+                </p>
+<a class="font-label text-[10px] uppercase tracking-[0.2em] text-primary border-b border-primary/20 pb-1 hover:border-primary transition-all" href="#">Local Guide</a>
+</article>
+<!-- Dublin -->
+<article class="group md:mt-24">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden mb-6 relative">
+<img alt="Dublin architecture" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Classic Georgian architecture and bridges in Dublin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfAllK3v3L2cz4ik3iPTsMWPVN6HHhFLb-KDZVuhucWWOC7SzF0s5lokv6_tvX_El8T2swUoKdJDuEyLE8P2KbRCNdyfiRhzafpNGFSOmVeUoitS0NY74wC3VGkQYMYRATbn2-MGR1TNYKRledOmgZN8hMJ3o2ypfQW246esMa5hM_P4YI3hH3nSLRSDf7fCbjeNiKvzrckqGRPHWW7G874FNv-J1FHqaS02ehe_U-TOdDh45Px_gSRz6Y4qGOb2FRdrpPzETMxZU"/>
+<div class="absolute top-4 right-4 bg-surface/90 backdrop-blur-md px-3 py-1 text-[10px] font-label uppercase tracking-tighter text-primary">
+                        Ireland
+                    </div>
+</div>
+<h3 class="font-headline text-3xl font-bold text-primary mb-3">Dublin</h3>
+<p class="text-secondary leading-relaxed mb-6">
+                    A city of letters and light. From the hallowed halls of Trinity College to the spirited pubs of Temple Bar, Dublin is a masterclass in conversation.
+                </p>
+<a class="font-label text-[10px] uppercase tracking-[0.2em] text-primary border-b border-primary/20 pb-1 hover:border-primary transition-all" href="#">City Archives</a>
+</article>
+<!-- Highlands -->
+<article class="group md:col-span-2 lg:max-w-4xl mx-auto text-center mt-12">
+<div class="aspect-[21/9] bg-surface-container overflow-hidden mb-8 relative">
+<img alt="Highlands mountains" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Expansive mountain range and loch in the Scottish Highlands" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB5oWaoSgwIk91m4HkKnTs698oDq4PLvMKzW-6_iMjNGEeSqGwY1Wo-bfTiuB06M5_2YN2dZn8GTn-tTYAHQulQRJwEwzQWSwTSG3ht1ICmBif7p7SX-fJaJQ35wvMSzvEAK9xeCxDHKQTv9GUN_0Y7MS5LbuxxCUKtpvszSkX5jFhwHMZmv1bVPgPiG0rv20WzOAkursqn1udSGEhsR3dlIT4kFJueW3WCDgI8zW3-7MXk3wCJS6CwyiwlnYBFELS3z8vqNARB2w"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="bg-[#fbf9f4] px-12 py-4 font-headline italic text-2xl shadow-xl">The Grand Finale</span>
+</div>
+</div>
+<div class="max-w-xl mx-auto">
+<h3 class="font-headline text-4xl font-bold text-primary mb-4">Highlands</h3>
+<p class="text-secondary leading-relaxed mb-8">
+                        The ultimate escape. A vast wilderness of deep lochs and soaring peaks that command silence and respect.
+                    </p>
+<button class="bg-primary text-on-primary px-10 py-4 font-label uppercase tracking-widest text-[10px] hover:opacity-90 transition-opacity">
+                        Begin The Expedition
+                    </button>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-8 pb-safe h-20 bg-[#fbf9f4]/80 backdrop-blur-xl border-t-[0.5px] border-[#061b0e]/10">
+<div class="flex flex-col items-center justify-center text-[#496173] pt-2 hover:text-[#061b0e] transition-colors cursor-pointer active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#061b0e] border-t-2 border-[#061b0e] pt-2 hover:text-[#061b0e] transition-colors cursor-pointer active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px]">Explore</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#496173] pt-2 hover:text-[#061b0e] transition-colors cursor-pointer active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="local_bar">local_bar</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px]">Pubs</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#496173] pt-2 hover:text-[#061b0e] transition-colors cursor-pointer active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px]">Menu</span>
+</div>
+</nav>
+</body></html>

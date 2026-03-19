@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-container": "#332a19",
+                        "surface-dim": "#dbdad5",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#021e2d",
+                        "on-secondary-container": "#4f6779",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f2f1ec",
+                        "tertiary": "#1e1607",
+                        "background": "#fbf9f4",
+                        "on-surface-variant": "#434843",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#504532",
+                        "inverse-primary": "#b4cdb8",
+                        "secondary": "#496173",
+                        "secondary-fixed-dim": "#b1cade",
+                        "primary-container": "#1b3022",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1b1c19",
+                        "on-primary-fixed-variant": "#364c3c",
+                        "secondary-container": "#cce6fb",
+                        "primary-fixed": "#d0e9d4",
+                        "inverse-surface": "#30312e",
+                        "outline": "#737973",
+                        "on-tertiary-container": "#9f917a",
+                        "outline-variant": "#c3c8c1",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#d4c4ab",
+                        "surface-bright": "#fbf9f4",
+                        "surface-tint": "#4d6453",
+                        "secondary-fixed": "#cce6fb",
+                        "on-secondary-fixed-variant": "#31495b",
+                        "surface-container-low": "#f5f3ee",
+                        "tertiary-fixed": "#f1e0c6",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f0eee9",
+                        "surface-variant": "#e4e2dd",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fbf9f4",
+                        "surface-container-high": "#eae8e3",
+                        "on-background": "#1b1c19",
+                        "primary": "#061b0e",
+                        "on-tertiary-fixed": "#231a0a",
+                        "primary-fixed-dim": "#b4cdb8",
+                        "on-primary-fixed": "#0b2013",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-container": "#819986",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Newsreader"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#fbf9f4] dark:bg-stone-900 shadow-[0_40px_40px_rgba(6,27,14,0.04)] docked full-width top-0 sticky z-50">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-7xl mx-auto">
+<button class="text-[#061b0e] dark:text-stone-100 hover:opacity-70 transition-opacity duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Noto_Serif'] font-bold tracking-tight text-2xl text-[#061b0e] dark:text-stone-100">Location Detail</h1>
+<div class="w-6"></div> <!-- Spacer for symmetry -->
+</div>
+</header>
+<main class="pb-32">
+<!-- Hero Section -->
+<section class="relative h-[795px] w-full overflow-hidden bg-surface-container">
+<img alt="The Old Man of Storr" class="w-full h-full object-cover" data-alt="Cinematic wide shot of The Old Man of Storr rock formation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo0GMh2GCiaS7LvfQ6cHsDOOUQhe-6gck-APe3NGNTsrOI9PqM0M_G510tZ0Kn23-7AbkKYq6I7EuR1mrpBPjrv_q0MCdClBfyaM-rjqoszj9Y4PRBJRGoQSe85j46ebGxhD_f5m-9aG20U4KLGvGhHvh3hH_EjoPvxMiT_uv2AuMo5mmnxbgkE-cfpxq9EgP8-UUYUWk9oApbbFZo4QcWZGjXJeqd0DFO6xNeQW1Hia5CMKJbJduDvePLNkqPiw4-FmGd3HJbsmQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-16 left-0 w-full px-6 md:px-12 max-w-7xl mx-auto">
+<div class="mb-4">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-surface-container-lowest">VOLUME 01 • ISSUE 04</span>
+</div>
+<h2 class="font-headline text-5xl md:text-8xl text-surface-container-lowest leading-none tracking-tighter italic">
+                    The Old Man <br/>of Storr
+                </h2>
+<div class="mt-8 flex items-center gap-4">
+<div class="h-[1px] w-24 bg-surface-container-lowest/30"></div>
+<p class="font-label text-xs uppercase tracking-[0.15em] text-surface-container-lowest">Isle of Skye, Scotland</p>
+</div>
+</div>
+</section>
+<!-- Magazine Introduction -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 mt-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-4">
+<p class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary mb-6">Introduction</p>
+<h3 class="font-headline text-3xl text-primary leading-tight mb-8">A monolith standing guard over the Sound of Raasay.</h3>
+<div class="bg-primary h-[0.5px] w-full opacity-10"></div>
+</div>
+<div class="md:col-span-7 md:col-start-6">
+<p class="text-xl md:text-2xl text-secondary font-body leading-relaxed mb-8 italic">
+                        The Storr is a prime example of the Trotternish landslip, the longest such feature in Great Britain. This landscape was formed by a series of ancient volcanic eruptions and subsequent landslides, leaving behind the jagged pinnacle we see today.
+                    </p>
+<div class="grid grid-cols-2 gap-8 mt-12">
+<div>
+<span class="font-label text-[10px] uppercase tracking-widest text-outline">Altitude</span>
+<p class="font-headline text-xl text-primary mt-1">719 Meters</p>
+</div>
+<div>
+<span class="font-label text-[10px] uppercase tracking-widest text-outline">Terrain</span>
+<p class="font-headline text-xl text-primary mt-1">Rugged Basalt</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Image Section -->
+<section class="mt-32 overflow-hidden">
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-3/5">
+<img alt="Highland Landscape" class="w-full aspect-[4/5] object-cover" data-alt="Misty highland landscape with green mossy hills" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqnQvjSnsV_sg0CmsgwM6eGRhEMIjUNl0Ot_6ovYpEHeismbN7VkiuWz4boIuJrALSWEWlJGwEhNNgwSXiiKxwjdB7Ek-Q9al3CaKU_VRGGAm5WQzPGaQ3_1aP_iwra9w4SU9crRCUyC_bJG6IPoB1cXVqts19OCLsZeShwLTKtJmo_2UI5NkqGj7uZ_wCA0EjznHOGUF1QwPIfBOFHKOwA0eTnt4K9lIyxXBZYS6W5PSjwJ1XAPtgwgx7Kl9zVXBj17AD6MLWXUg"/>
+</div>
+<div class="px-6 md:px-12 md:w-2/5">
+<div class="max-w-md">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary block mb-6">Historical Context</span>
+<h4 class="font-headline text-4xl text-primary mb-8">A Storied History</h4>
+<div class="border-l border-primary/20 pl-8 space-y-6">
+<p class="text-lg leading-relaxed text-on-surface/80">
+                                Legend speaks of a giant who resided on the Trotternish Ridge. When he was laid to rest, his thumb remained visible above the earth—the "Old Man" itself.
+                            </p>
+<p class="text-lg leading-relaxed text-on-surface/80">
+                                Beyond folklore, the area serves as a vital geological record, showcasing layers of Jurassic sedimentary rocks capped by thick sequences of Paleogene lavas.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Ascent Section (Two-Column Layout) -->
+<section class="bg-surface-container-low py-32 mt-32">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="mb-16 flex justify-between items-end border-b border-outline-variant/30 pb-4">
+<h4 class="font-headline text-5xl text-primary">The Ascent</h4>
+<span class="font-label text-xs uppercase tracking-widest text-secondary">A Journey Upward</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24">
+<div class="space-y-12">
+<div class="group">
+<div class="flex items-baseline gap-4 mb-2">
+<span class="font-headline text-4xl text-primary/20">01.</span>
+<h5 class="font-headline text-2xl text-primary">The Sanctuary Path</h5>
+</div>
+<p class="text-lg text-secondary leading-relaxed pl-12">
+                                A well-maintained gravel path winds through the lower slopes, offering immediate views of the Storr Lochs and the mainland mountains.
+                            </p>
+</div>
+<div class="group">
+<div class="flex items-baseline gap-4 mb-2">
+<span class="font-headline text-4xl text-primary/20">02.</span>
+<h5 class="font-headline text-2xl text-primary">The Needle's Eye</h5>
+</div>
+<p class="text-lg text-secondary leading-relaxed pl-12">
+                                As you climb higher, the path becomes steeper. You'll pass beneath the towering 'Needle', a separate pinnacle that frames the horizon.
+                            </p>
+</div>
+</div>
+<div class="relative mt-12 md:mt-0">
+<div class="absolute -top-12 -left-12 w-32 h-32 bg-primary-fixed/30 z-0"></div>
+<img alt="Mountain Path" class="relative z-10 w-full aspect-[3/4] object-cover shadow-2xl shadow-primary/5" data-alt="Steep mountain hiking trail leading to rocky peaks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6X1q7A1aHdOpehMRzI_iHA1EHdp9Bq3AhZbEasyK8PnsJySglpF1dWEKfp9FcEn7rRF1QVH9LJmKWPau7LiKJU1LVDKtJha_AYUx_MY2rIWOLXOspYgZ024HacWbbR6u2K853NZ7nRSpq95ycJ2ioKM4ORku1XZ9VhOzhKxucj7cOu5OUhyy4Z0N7dSd8JC7QVlBKhk8Hu5lKmvQzVoAWzZigvAG_zKVLywmOuzWtQCCskZ727XUrq4QA3uiO0QOJEHTpYeFwvHw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Traveler's Notes (Bento-style Grid) -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-32">
+<h4 class="font-headline text-4xl text-primary mb-16 text-center italic">Traveler's Notes</h4>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<!-- Grid Item 1 -->
+<div class="bg-surface-container-high p-12 flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-primary text-4xl">family_restroom</span>
+<div>
+<h6 class="font-headline text-xl text-primary mb-4">For the Family of 4</h6>
+<p class="text-secondary leading-relaxed">The main path is accessible for children aged 6+, though the final scramble to the base requires caution.</p>
+</div>
+</div>
+<!-- Grid Item 2 -->
+<div class="bg-primary text-surface p-12 flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-surface-container-low text-4xl">schedule</span>
+<div>
+<h6 class="font-headline text-xl text-surface-container-low mb-4">Timing &amp; Light</h6>
+<p class="text-surface-container-low/80 leading-relaxed">Arrive at dawn to capture the first light hitting the face of the pinnacles. Allow 2-3 hours for a round trip.</p>
+</div>
+</div>
+<!-- Grid Item 3 -->
+<div class="bg-surface-container-highest p-12 flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-secondary text-4xl">cloud_queue</span>
+<div>
+<h6 class="font-headline text-xl text-primary mb-4">The Elements</h6>
+<p class="text-secondary leading-relaxed">Skye's weather is notoriously fickle. Waterproof gear and sturdy boots are non-negotiable, even on clear days.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pull Quote Section -->
+<section class="max-w-5xl mx-auto px-6 py-24">
+<div class="relative pl-12 border-l-[0.5px] border-primary">
+<p class="font-headline text-3xl md:text-5xl text-secondary leading-tight">
+                    "There are places in this world where the silence speaks louder than words. The Storr is one of them."
+                </p>
+<cite class="block mt-8 font-label text-xs uppercase tracking-[0.2em] text-outline">— Editorial Team, Issue 04</cite>
+</div>
+</section>
+<!-- Map Section (Full Width) -->
+<section class="w-full h-96 bg-surface-container overflow-hidden">
+<img alt="Isle of Skye Map Overlay" class="w-full h-full object-cover grayscale opacity-40 hover:grayscale-0 transition-all duration-700" data-alt="Abstract map representation of Isle of Skye coastline" data-location="Isle of Skye, Scotland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ6AnJUUe_JE1rXDUynrjYI8nEWFNiYniLH8__gs374zFDcG4i8fnQbMM3g12H8svA8x_MrycRlBoDklRkShSWNJAy2PM75JuDQG3EUKBLh_rn7DzFzm76Ia3uyJFgh9WOMb1Nocg2YhBGbg3Chscyv2OFqSjUiqHFVNgFtSf1hW3wkYtDKvmGbCiICQI47z-yWtM6P1N2fDyrMgbNLDET7sS-lIh2ZPgvTvm3H8toLY527krnJJf4jBjVqM7eg_yJCi5JVxxfhn0"/>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe h-20 bg-[#fbf9f4]/80 dark:bg-stone-900/80 backdrop-blur-md z-50 border-t-[0.5px] border-[#061b0e]/10 md:hidden">
+<a class="flex flex-col items-center justify-center text-[#496173] dark:text-stone-500 pt-2 hover:text-[#061b0e] dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#061b0e] dark:text-white font-bold border-t-2 border-[#061b0e] dark:border-white pt-2 hover:text-[#061b0e] dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#496173] dark:text-stone-500 pt-2 hover:text-[#061b0e] dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">local_bar</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Pubs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#496173] dark:text-stone-500 pt-2 hover:text-[#061b0e] dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">menu</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Menu</span>
+</a>
+</nav>
+<!-- Desktop Navigation (Integrated in TopAppBar Logic but kept subtle) -->
+<div class="hidden md:block fixed right-8 top-1/2 -translate-y-1/2 z-40 space-y-4">
+<div class="h-12 w-[1px] bg-primary/20 mx-auto"></div>
+<div class="flex flex-col gap-8 items-center">
+<span class="font-label text-[10px] [writing-mode:vertical-lr] uppercase tracking-widest text-secondary hover:text-primary transition-colors cursor-pointer">Archive</span>
+<span class="font-label text-[10px] [writing-mode:vertical-lr] uppercase tracking-widest text-primary font-bold cursor-pointer">Current Issue</span>
+<span class="font-label text-[10px] [writing-mode:vertical-lr] uppercase tracking-widest text-secondary hover:text-primary transition-colors cursor-pointer">About</span>
+</div>
+<div class="h-12 w-[1px] bg-primary/20 mx-auto"></div>
+</div>
+</body></html>

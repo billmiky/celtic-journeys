@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#fbf9f4",
+              "primary-container": "#1b3022",
+              "tertiary-fixed-dim": "#d4c4ab",
+              "surface-variant": "#e4e2dd",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "inverse-surface": "#30312e",
+              "on-surface": "#1b1c19",
+              "outline-variant": "#c3c8c1",
+              "surface-dim": "#dbdad5",
+              "on-secondary-fixed": "#021e2d",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#f2f1ec",
+              "secondary-fixed-dim": "#b1cade",
+              "on-secondary-fixed-variant": "#31495b",
+              "surface-container": "#f0eee9",
+              "tertiary-container": "#332a19",
+              "primary-fixed": "#d0e9d4",
+              "on-tertiary-container": "#9f917a",
+              "on-secondary-container": "#4f6779",
+              "error": "#ba1a1a",
+              "surface": "#fbf9f4",
+              "on-primary-container": "#819986",
+              "primary": "#061b0e",
+              "surface-tint": "#4d6453",
+              "on-tertiary-fixed": "#231a0a",
+              "surface-container-low": "#f5f3ee",
+              "on-background": "#1b1c19",
+              "surface-container-highest": "#e4e2dd",
+              "outline": "#737973",
+              "secondary": "#496173",
+              "on-tertiary-fixed-variant": "#504532",
+              "surface-container-high": "#eae8e3",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fbf9f4",
+              "on-primary-fixed-variant": "#364c3c",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed": "#f1e0c6",
+              "inverse-primary": "#b4cdb8",
+              "on-primary-fixed": "#0b2013",
+              "on-surface-variant": "#434843",
+              "secondary-fixed": "#cce6fb",
+              "on-primary": "#ffffff",
+              "secondary-container": "#cce6fb",
+              "tertiary": "#1e1607",
+              "primary-fixed-dim": "#b4cdb8",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Newsreader"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            background-color: #fbf9f4;
+            color: #061b0e;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 4px 40px rgba(6, 27, 14, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body selection:bg-primary-fixed selection:text-primary overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 h-16 bg-[#fbf9f4] dark:bg-[#061b0e] shadow-[0px_4px_40px_rgba(6,27,14,0.04)]">
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-70 transition-opacity duration-300 active:translate-y-px transition-transform text-[#061b0e] dark:text-[#fbf9f4]">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Noto_Serif'] tracking-tight leading-tight text-xl font-bold italic text-[#061b0e] dark:text-[#fbf9f4]">
+            Issue No. 01: The Highlands
+        </h1>
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-70 transition-opacity duration-300 active:translate-y-px transition-transform text-[#061b0e] dark:text-[#fbf9f4]">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</header>
+<main class="pt-16 min-h-screen flex flex-col">
+<!-- Hero Section: The Monograph Cover -->
+<section class="relative w-full px-6 md:px-12 pt-12 pb-24 md:pt-24 md:pb-32 flex flex-col items-center">
+<!-- PWA Install Indicator (Subtle Editorial Style) -->
+<div class="mb-12 self-end md:self-center">
+<button class="flex items-center gap-3 px-4 py-2 bg-surface-container-low hover:bg-surface-container-high transition-colors text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+<span class="font-label uppercase tracking-[0.2em] text-[10px]">Add to Collection</span>
+</button>
+</div>
+<div class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<!-- Main Title: Intentional Asymmetry -->
+<div class="md:col-span-7 order-2 md:order-1">
+<div class="relative z-10">
+<span class="font-label uppercase tracking-[0.3em] text-[12px] text-secondary mb-4 block">Summer Edition 2024</span>
+<h2 class="font-headline text-6xl md:text-8xl lg:text-[10rem] text-primary leading-[0.85] tracking-tighter mb-8 italic md:-ml-8">
+                            The<br/>Highlands
+                        </h2>
+<div class="max-w-md ml-auto md:ml-0">
+<p class="font-body text-xl md:text-2xl text-secondary leading-relaxed italic border-l border-primary/20 pl-6">
+                                A curated journey through the mist-shrouded peaks and silent glens of Scotland's untamed north.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Hero Image: Editorial Aspect Ratio & Bleed -->
+<div class="md:col-span-5 order-1 md:order-2 relative">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-high">
+<img alt="Misty Scottish valley at dawn" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Misty Scottish valley with rolling green hills and fog" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbl-SwpKAko05KXwPcdhnRSyXBMv6LNoydlAyZWQQtpAVuqt6yk5IWXqMJZ_-3YU9_jUy4CJHB301w4KZ2nLbR2hofdioO4lHMVfrHSHFdRDlUOQo35MOCIOdRQ08mU5PONHT4MFyY7cDO0X94u4VnCEPkwKWGTHBQ3yMBYrRwlZprU3raqY9IecTi1PHCf7m8tvJLOGtFkTxL6SMPjg9ybXTb38RBlxDUeK6SWnE3q5kqOCcIyXfIOEv5lxZxomlbEivh6v--gb8"/>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/5 hidden md:block"></div>
+</div>
+</div>
+<!-- CTA: Start the Journey -->
+<div class="mt-20 md:mt-32 w-full flex flex-col items-center gap-8">
+<button class="group relative px-12 py-6 bg-primary text-on-primary font-label uppercase tracking-[0.2em] text-sm flex items-center gap-4 hover:opacity-90 transition-all">
+                    Start the Journey
+                    <span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+</button>
+<p class="font-label text-[10px] uppercase tracking-[0.1em] text-secondary/60">Estimated reading time: 14 minutes</p>
+</div>
+</section>
+<!-- Secondary Section: Featured Chapters (Bento-lite) -->
+<section class="bg-surface-container-low py-24 px-6 md:px-12">
+<div class="max-w-6xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<h3 class="font-headline text-4xl text-primary italic">Inside this Edition</h3>
+<div class="h-px flex-grow bg-primary/10 mx-8 mb-4 hidden md:block"></div>
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary">Table of Contents</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+<!-- Chapter 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] mb-6 overflow-hidden">
+<img alt="Whisky distillery in Scotland" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Antique whisky barrels in a dark cellar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0biII5r_92qfJODEySc4xQpH0iVCAF4BxIBwHd8qqLEhje7Sa_bSFoZuQdMloD0CT0yanY7h4fc43KMslS-RoOA2vYaw6gguLc8-0BHtafMZmz1OOWWZEfjDKbKItaBhuWfjk500hbKwciN2Dq9gtodopTobWKQErP7-TOZGDgOYAwT_YjT0yvCXm4bGfpWVGa4-QXF2GWBpFuFD-e2Z0iAzVDeQno0T17F7XE3uyNM1M4OZoGOjvhaqWq8cnNnAhqbpW_426KuM"/>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.1em] text-secondary">Chapter 01</span>
+<h4 class="font-headline text-2xl text-primary mt-2 group-hover:italic transition-all">Whisky Trails: The Liquid Gold</h4>
+</div>
+<!-- Chapter 2 -->
+<div class="group cursor-pointer pt-12">
+<div class="aspect-[2/3] mb-6 overflow-hidden">
+<img alt="Rugged coastal cliffs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Steep black sea cliffs with crashing waves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1MayZ6PIXfbSgbzmruhZ5QI50XUOG1DdvgE9pkG80w1V5XWYDNql8Sz5r0eW_Vw7R7B9ZV4bKscTRZssmI0vu8b9U4MSxyXIei81LGRtuDYF8rC0tLkLUIDDj7CkcSPx1JVrW1TPPzXljXk_3diWHaVb2av2CMf3RCY2Yr4d644u_aUIeVILX_xt8QRWnPi1yTcazoRzN8KAqhbRJ3txI-Brq-pb74pAR8SWi4TLGmRzLwK55_k2Yjo9ojqBD17gzCoVJE3iWBmk"/>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.1em] text-secondary">Chapter 02</span>
+<h4 class="font-headline text-2xl text-primary mt-2 group-hover:italic transition-all">Edge of the World: Coastal Routes</h4>
+</div>
+<!-- Chapter 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] mb-6 overflow-hidden">
+<img alt="Old stone castle in the Highlands" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Eilean Donan castle reflected in calm water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuj8Pw6o7YINm0Oex6xX3S4TaexKExDiAnoClS_XihvYFqCvVHSTmJrGaE7r0qoG9iDOReaj5d9yrN2FMcb_IIsPEQMrAvK_gYH97WLFFbdofso3BzAWYVmkAxydNnCbiHOn6KDJ1tKpY3Cw_RmTppeVfd12uU8QOGOSCbWepoZio0jQLEOPfA0D7yg-LXSfyCvfKo_tY-NInOSWd6TbWi9eAG-Jc6rYN-xvSqFtX4kSYbSUKY5DsI3nCcrSei8CoogoGNm0ppKs0"/>
+</div>
+<span class="font-label text-[10px] uppercase tracking-[0.1em] text-secondary">Chapter 03</span>
+<h4 class="font-headline text-2xl text-primary mt-2 group-hover:italic transition-all">The Silent Echo: Highland Archives</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Pull-Quote Section -->
+<section class="py-32 px-6 flex justify-center items-center bg-surface">
+<div class="max-w-3xl flex items-start gap-8">
+<div class="w-px h-32 bg-primary/30 shrink-0"></div>
+<blockquote class="font-headline text-3xl md:text-5xl text-secondary leading-tight italic">
+                    "In the Highlands, time is not a line, but a layer of mist resting over ancient stone."
+                </blockquote>
+</div>
+</section>
+<div class="h-20"></div> <!-- Spacer for BottomNavBar -->
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-8 pb-safe h-20 bg-[#fbf9f4]/80 dark:bg-[#061b0e]/80 backdrop-blur-xl border-t-[0.5px] border-[#061b0e]/10 dark:border-[#fbf9f4]/10">
+<a class="flex flex-col items-center justify-center text-[#061b0e] dark:text-[#fbf9f4] border-t-2 border-[#061b0e] dark:border-[#fbf9f4] pt-2 scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#496173] dark:text-[#eae8e3] pt-2 hover:text-[#061b0e] dark:hover:text-[#fbf9f4] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#496173] dark:text-[#eae8e3] pt-2 hover:text-[#061b0e] dark:hover:text-[#fbf9f4] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="local_bar">local_bar</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Bar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#496173] dark:text-[#eae8e3] pt-2 hover:text-[#061b0e] dark:hover:text-[#fbf9f4] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[10px] mt-1">Index</span>
+</a>
+</nav>
+</body></html>
